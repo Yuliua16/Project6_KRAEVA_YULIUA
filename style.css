@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f9f9f9;
+}
+
+.slider-container {
+  position: relative;
+  width: 600px; /* Фиксированная ширина изображения */
+}
+
+#slider-img {
+  width: 105%;
+  height: 105%;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  right: -10px; /* кнопка частично за пределами изображения или внутри — настрой по вкусу */
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px; /* квадратная кнопка */
+  font-size: 18px;
+  background: rgba(124, 121, 121, 0);
+  color: white;
+  border: 1px solid #ccc;
+  border-radius: 4px; /* или 0 для полностью квадратной без скруглений */
+  cursor: pointer;
+  z-index: 10;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+
+.slider-btn:hover {
+  background: white;
+  color: #000;
+}  
